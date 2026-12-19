@@ -1,0 +1,14 @@
+# Never commit the WordPress site: it holds credentials and user data
+app/
+conf/
+logs/
+wp-config.php
+*.sql
+*.sql.gz
+.env
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
